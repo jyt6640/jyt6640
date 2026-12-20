@@ -1,7 +1,7 @@
 ## 정용태 / Yongtae Jung 👋 
  
 <details name="profile-language" open>
-<summary><strong>한국어</strong></summary>
+<summary><strong>한국어</strong></summary> 
 
 제가 만든 서비스를 직접 써보며 개선할 점을 찾고, 동료들과 해결 방법을 검토하는 백엔드 개발자입니다.
 
