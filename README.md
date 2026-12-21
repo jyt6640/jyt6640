@@ -10,7 +10,7 @@
 ### 프로젝트
 
 <table>
-  <thead>
+  <thead> 
     <tr>
       <th width="33%" align="center"><a href="https://github.com/woowacourse-teams/2026-knot"><img src="./assets/knot-logo.jpg" height="22" alt="Knot logo"></a></th>
       <th width="33%" align="center"><a href="https://github.com/Yanus306/yanus-groupware-BE"><img src="https://raw.githubusercontent.com/Yanus306/yanus-groupware/main/src/assets/logo.png" height="78" alt="yANUs Groupware logo"></a></th>
